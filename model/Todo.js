@@ -1,11 +1,13 @@
-export default class Todo{
+export default class Todo {
     id;
     todoName;
     status;
+    date;
 
-    constructor(id,todoName,status){
-        this.id=id;
-        this.todoName=todoName;
-        this.status=status;
+    constructor(id, todoName, status, date) {
+        this.id = id;
+        this.todoName = todoName;
+        this.status = status;
+        this.date = date;
     }
 }

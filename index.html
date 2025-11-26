@@ -5,9 +5,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To-Do App</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 </head>
 
-<body>
+<body class="bg-light min-vh-100 d-flex align-items-center">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8 col-xl-6">
+
+                <div class="text-center mb-4">
+                    <h1 class="display-5 fw-bold text-dark mb-2">Today's Tasks</h1>
+                    <p class="text-muted">Wednesday, November 25, 2025</p>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 mb-4">
+                    <div class="card-body p-4">
+                        <div class="d-flex gap-3">
+                            <input type="text" id="txtTask" class="form-control form-control border-0 bg-light rounded-3 px-4"
+                                placeholder="What needs to be done?">
+                            <button id="btnAdd" class="btn btn-primary rounded-3 px-5 text-nowrap shadow-sm">
+                                <i class="fas fa-plus me-2"></i>Add Task
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+
+                        <div class="d-flex gap-2 mb-4">
+                            <button class="btn btn-primary rounded-pill px-4">All</button>
+                            <button class="btn btn-outline-secondary rounded-pill px-4">Active</button>
+                            <button class="btn btn-outline-secondary rounded-pill px-4">Completed</button>
+                        </div>
+
+                        <ul class="list-group list-group-flush" id="taskContainer"></ul>
+
+                        <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                            <span class="text-muted"><span id="taskCount">0</span> items left</span>
+                            <button class="btn btn-sm btn-outline-secondary rounded-pill">Clear completed</button>
+                         </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
 
     <script type="module" src="src/app.js"></script>
 </body>
